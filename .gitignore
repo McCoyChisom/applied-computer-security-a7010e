@@ -1,0 +1,11 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# PRIVATE KEYS - never commit
+*.key
+
+# CSRs and CA serial file (regenerable, not needed)
+*.csr
+*.srl
